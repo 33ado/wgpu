@@ -1,8 +1,5 @@
-use wgpu_practice::run;
+use himmel::run;
 
-fn main() -> Result<(), Box<dyn std::error::Error>> {
-    env_logger::init();
+fn main() {
     let _ = run();
-
-    Ok(())
 }
